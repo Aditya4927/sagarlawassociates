@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Shield, Award, Users } from "lucide-react";
+import { ArrowRight, Scale, MapPin, Clock } from "lucide-react";
 
 const Hero = () => {
   const scrollToContact = () => {
@@ -28,14 +28,14 @@ const Hero = () => {
       {/* Gradient Overlay */}
       <div className="absolute inset-0 bg-gradient-to-r from-navy via-navy/95 to-navy/80" />
 
-      <div className="container mx-auto px-4 lg:px-8 relative z-10 pt-20">
+      <div className="container mx-auto px-4 lg:px-8 relative z-10 pt-20 pb-24">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Content */}
           <div className="text-center lg:text-left">
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold/10 border border-gold/30 mb-6 animate-fade-up">
-              <Shield className="h-4 w-4 text-gold" />
+              <Scale className="h-4 w-4 text-gold" />
               <span className="text-gold text-sm font-medium">
-                Trusted Legal Excellence Since 1999
+                Established 1999 &bull; Tis Hazari District Court, Delhi
               </span>
             </div>
 
@@ -43,84 +43,56 @@ const Hero = () => {
               className="text-4xl md:text-5xl lg:text-6xl font-serif font-bold text-cream leading-tight mb-6 animate-fade-up"
               style={{ animationDelay: "0.1s" }}
             >
-              Justice Served with{" "}
-              <span className="text-gradient-gold">Integrity</span> and{" "}
-              <span className="text-gradient-gold">Excellence</span>
+              Sagar{" "}
+              <span className="text-gradient-gold">Law Associates</span>
             </h1>
 
             <p
               className="text-lg text-cream/70 mb-8 max-w-xl mx-auto lg:mx-0 animate-fade-up"
               style={{ animationDelay: "0.2s" }}
             >
-              At Sagar Law Associates, we combine decades of legal expertise with
-              a client-first approach. Your victory is our mission.
+              Advocates and legal practitioners based at Chamber No. C-114, Tis
+              Hazari District Court, Delhi, handling civil, criminal, family,
+              property, corporate, and employment matters.
             </p>
 
             <div
               className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start animate-fade-up"
               style={{ animationDelay: "0.3s" }}
             >
-              {/* ✅ FIXED - Scrolls to contact section */}
               <Button
                 variant="gold"
                 size="xl"
                 className="group"
-                onClick={scrollToContact}
+                onClick={scrollToPractice}
               >
-                Schedule Consultation
+                Areas of Practice
                 <ArrowRight className="h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </Button>
 
-              {/* ✅ FIXED - Scrolls to practice areas section */}
               <Button
                 variant="goldOutline"
                 size="xl"
-                onClick={scrollToPractice}
+                onClick={scrollToContact}
               >
-                Our Practice Areas
+                Chamber Contact
               </Button>
-            </div>
-
-            {/* Stats */}
-            <div
-              className="grid grid-cols-3 gap-8 mt-12 pt-8 border-t border-cream/10 animate-fade-up"
-              style={{ animationDelay: "0.4s" }}
-            >
-              <div className="text-center lg:text-left">
-                <div className="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">
-                  500+
-                </div>
-                <div className="text-cream/60 text-sm">Cases Won</div>
-              </div>
-              <div className="text-center lg:text-left">
-                <div className="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">
-                  30+
-                </div>
-                <div className="text-cream/60 text-sm">Years Experience</div>
-              </div>
-              <div className="text-center lg:text-left">
-                <div className="text-3xl lg:text-4xl font-serif font-bold text-gold mb-1">
-                  97%
-                </div>
-                <div className="text-cream/60 text-sm">Success Rate</div>
-              </div>
             </div>
           </div>
 
-          {/* Trust Indicators */}
+          {/* Factual Chamber Particulars */}
           <div className="hidden lg:flex flex-col gap-6">
             <div className="bg-cream/5 backdrop-blur-sm border border-cream/10 rounded-2xl p-8 animate-scale-in">
               <div className="flex items-start gap-4">
                 <div className="p-3 bg-gold/20 rounded-xl">
-                  <Award className="h-8 w-8 text-gold" />
+                  <MapPin className="h-8 w-8 text-gold" />
                 </div>
                 <div>
                   <h3 className="text-xl font-serif font-semibold text-cream mb-2">
-                    Award-Winning Firm
+                    Chamber Address
                   </h3>
-                  <p className="text-cream/60">
-                    Recognized for excellence in legal practice and client
-                    satisfaction across multiple practice areas.
+                  <p className="text-cream/70">
+                    Chamber No. C-114, Tis Hazari District Court, Delhi – 110054
                   </p>
                 </div>
               </div>
@@ -132,15 +104,15 @@ const Hero = () => {
             >
               <div className="flex items-start gap-4">
                 <div className="p-3 bg-gold/20 rounded-xl">
-                  <Users className="h-8 w-8 text-gold" />
+                  <Scale className="h-8 w-8 text-gold" />
                 </div>
                 <div>
                   <h3 className="text-xl font-serif font-semibold text-cream mb-2">
-                    Client-Centered Approach
+                    Courts &amp; Forums
                   </h3>
-                  <p className="text-cream/60">
-                    We prioritize your needs and maintain transparent
-                    communication throughout your legal journey.
+                  <p className="text-cream/70">
+                    Tis Hazari District Courts, District Courts across Delhi,
+                    Tribunals, and the High Court of Delhi.
                   </p>
                 </div>
               </div>
@@ -152,18 +124,19 @@ const Hero = () => {
             >
               <div className="flex items-start gap-4">
                 <div className="p-3 bg-gold/20 rounded-xl">
-                  <Shield className="h-8 w-8 text-gold" />
+                  <Clock className="h-8 w-8 text-gold" />
                 </div>
                 <div>
                   <h3 className="text-xl font-serif font-semibold text-cream mb-2">
-                    Confidential & Secure
+                    Chamber Hours
                   </h3>
-                  <p className="text-cream/60">
-                    Your privacy is paramount. All consultations and case
-                    details remain strictly confidential.
+                  <p className="text-cream/70">
+                    Monday – Saturday: 8:00 AM – 7:00 PM
+                    <br />
+                    Sunday: By Prior Appointment Only
                   </p>
                 </div>
-                </div>
+              </div>
             </div>
           </div>
         </div>
