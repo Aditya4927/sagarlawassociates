@@ -9,7 +9,6 @@ const Header = () => {
     { name: "Home", href: "#home" },
     { name: "About", href: "#about" },
     { name: "Practice Areas", href: "#practice" },
-    { name: "Why Us", href: "#why-us" },
     { name: "Contact", href: "#contact" },
   ];
 
@@ -50,15 +49,17 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* CTA Button - Desktop - NOW WORKS! */}
+          {/* Desktop Contact Button */}
           <div className="hidden lg:block">
             <Button variant="gold" size="lg" onClick={scrollToContact}>
-              Free Consultation
+              Chamber Contact
             </Button>
           </div>
 
           {/* Mobile Menu Toggle */}
           <button
+            type="button"
+            aria-label="Toggle navigation menu"
             className="lg:hidden p-2 text-cream"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
           >
@@ -80,9 +81,8 @@ const Header = () => {
                   {link.name}
                 </a>
               ))}
-              {/* CTA Button - Mobile - NOW WORKS! */}
               <Button variant="gold" className="mt-4" onClick={scrollToContact}>
-                Free Consultation
+                Chamber Contact
               </Button>
             </nav>
           </div>
