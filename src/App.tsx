@@ -13,15 +13,13 @@ const queryClient = new QueryClient();
 function App() {
   return (
     <QueryClientProvider client={queryClient}>
-      
-      {/* ✅ SEO only — DO NOT wrap layout */}
       <Helmet>
-        <title>Sagar Law Associates | Trusted Legal Excellence</title>
+        <title>Sagar Law Associates | Advocates, Tis Hazari District Court, Delhi</title>
         <meta
           name="description"
-          content="Sagar Law Associates - Premier law firm offering expert legal services in civil litigation, corporate law, family law, property disputes, and criminal defense."
+          content="Sagar Law Associates, Chamber No. C-114, Tis Hazari District Court, Delhi - 110054. Factual information regarding advocates, qualifications, areas of practice, and chamber contact details."
         />
-        <link rel="canonical" href="https://www.sagarlawassociates.com/" />
+        <link rel="canonical" href="https://sagarlawassociates.com/" />
       </Helmet>
 
       <TooltipProvider>
@@ -34,7 +32,6 @@ function App() {
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>
-
       </TooltipProvider>
     </QueryClientProvider>
   );
