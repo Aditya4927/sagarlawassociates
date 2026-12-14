@@ -6,7 +6,7 @@ const About = () => {
     {
       icon: FileCheck,
       label: "State Bar Council",
-      value: "Bar Council of Delhi — Enrolment No. [D/207/1997-R]",
+      value: "Bar Council of Delhi — Enrolment No. [D/207/1998-R]",
     },
     {
       icon: Scale,
