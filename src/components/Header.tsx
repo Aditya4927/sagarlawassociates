@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Scale } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -23,9 +23,11 @@ const Header = () => {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-3 group">
-            <div className="p-2 bg-gold/10 rounded-lg group-hover:bg-gold/20 transition-colors">
-              <Scale className="h-6 w-6 text-gold" />
-            </div>
+            <img
+              src="/favicon.png"
+              alt="Sagar Law Associates Emblem"
+              className="h-11 w-11 rounded-full object-cover border border-gold/40"
+            />
             <div>
               <span className="text-xl font-serif font-semibold text-cream">
                 Sagar Law
