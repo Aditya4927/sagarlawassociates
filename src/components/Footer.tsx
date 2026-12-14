@@ -141,17 +141,17 @@ const Footer = () => {
           </div>
         </div>
 
-        {/* Google Maps Embed */}
+       {/* Google Maps Embed */}
         <div className="mb-12 rounded-2xl overflow-hidden border border-cream/10">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3499.8!2d77.2!3d28.67!2m3!1f0!2f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd0!2sTis+Hazari+Court%2C+Delhi!5e0!3m2!1sen!2sin!4v1"
+            src="https://maps.google.com/maps?q=Tis+Hazari+Court,+Delhi+110054&t=&z=16&ie=UTF8&iwloc=&output=embed"
             width="100%"
-            height="200"
+            height="220"
             style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Sagar Law Associates Chamber Location"
+            title="Sagar Law Associates — Tis Hazari Court, Delhi"
           />
         </div>
 
