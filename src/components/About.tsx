@@ -1,5 +1,4 @@
 import { Scale, Building2, GraduationCap, FileCheck } from "lucide-react";
-import logo from "../assets/logo.png";
 
 const About = () => {
   const credentials = [
@@ -37,7 +36,7 @@ const About = () => {
                 <div className="text-center p-8">
                   <div className="w-32 h-32 mx-auto bg-gold/20 rounded-full flex items-center justify-center mb-6 overflow-hidden">
                     <img
-                      src={logo}
+                      src="/favicon.png"
                       alt="Sagar Law Associates Logo"
                       className="w-full h-full object-cover"
                     />
