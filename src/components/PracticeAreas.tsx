@@ -5,37 +5,37 @@ const practiceAreas = [
     icon: Scale,
     title: "Civil Litigation",
     description:
-      "Expert representation in civil disputes, property matters, and contractual disagreements with a focus on achieving favorable settlements.",
+      "Civil suits, recovery proceedings, injunctions, partition suits, contractual disputes, and civil appeals before District Courts and the High Court.",
   },
   {
     icon: Building,
-    title: "Corporate Law",
+    title: "Corporate & Commercial Law",
     description:
-      "Comprehensive legal support for businesses including company formation, compliance, mergers, and corporate governance.",
+      "Company compliance, commercial agreements, contractual drafting, and commercial dispute proceedings.",
   },
   {
     icon: Users,
-    title: "Family Law",
+    title: "Family & Matrimonial Law",
     description:
-      "Compassionate guidance through divorce, custody, maintenance, and other sensitive family legal matters.",
+      "Matters relating to divorce, maintenance, child custody, restitution of conjugal rights, domestic violence proceedings, and family settlements.",
   },
   {
     icon: FileText,
     title: "Property & Real Estate",
     description:
-      "Complete assistance in property transactions, title verification, registration, and real estate disputes.",
+      "Title verification, drafting and registration of sale deeds, lease deeds, wills, succession matters, and property-related litigation.",
   },
   {
     icon: Shield,
-    title: "Criminal Defense",
+    title: "Criminal Defence",
     description:
-      "Vigorous defense representation ensuring your rights are protected throughout the criminal justice process.",
+      "Bail applications, trial proceedings, quashing petitions, complaints under Section 138 of the Negotiable Instruments Act, and criminal appeals.",
   },
   {
     icon: Briefcase,
-    title: "Employment Law",
+    title: "Employment & Service Law",
     description:
-      "Protection of employee rights and employer interests in workplace disputes, contracts, and compliance matters.",
+      "Employment contracts, workplace compliance, service disputes, and representation before labour courts and tribunals.",
   },
 ];
 
@@ -47,17 +47,15 @@ const PracticeAreas = () => {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-block px-4 py-1.5 bg-navy/10 rounded-full mb-4">
             <span className="text-navy text-sm font-medium tracking-wider uppercase">
-              Our Expertise
+              Areas of Practice
             </span>
           </div>
           <h2 className="text-3xl lg:text-4xl font-serif font-bold text-foreground mb-6">
-            Comprehensive <span className="text-gold">Legal Services</span> for
-            Every Need
+            Practice <span className="text-gold">Areas</span>
           </h2>
           <p className="text-muted-foreground text-lg">
-            Our experienced attorneys provide skilled representation across a
-            wide range of practice areas, ensuring you receive the specialized
-            attention your case deserves.
+            Factual overview of the areas in which the chamber appears before
+            District Courts, Tribunals, and the High Court of Delhi.
           </p>
         </div>
 
